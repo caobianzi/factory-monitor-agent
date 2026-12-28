@@ -4,7 +4,7 @@ import re
 import streamlit as st
 import pandas as pd
 from zhipuai import ZhipuAI
-from my_key import API_KEY
+API_KEY = st.secrets["API_KEY"]
 import html as _html  
 
 
