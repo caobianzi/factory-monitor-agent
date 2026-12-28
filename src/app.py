@@ -4,8 +4,11 @@ import re
 import streamlit as st
 import pandas as pd
 from zhipuai import ZhipuAI
-API_KEY = st.secrets["API_KEY"]
-import html as _html  
+import html as _html
+try:
+    API_KEY = st.secrets["API_KEY"]     
+except KeyError:
+    from my_key import API_KEY         
 
 
 def inline_format(text):
